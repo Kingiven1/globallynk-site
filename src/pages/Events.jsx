@@ -1,29 +1,18 @@
 import GradientOrb from '../components/GradientOrb';
 import { color, eyebrow, h1, body, buttonPrimary, buttonGhost, container, section, space, font, radius } from '../styles/tokens';
-import tablesTurnedFlyer from '../assets/images/tables-turned-flyer.jpg';
+import tablesTurnedFinalFlyer from '../assets/images/tables-turned-final-flyer.jpg';
 import workshopFlyer from '../assets/images/workshopflyer.png';
 import dcDecWorkshopFlyer from '../assets/images/dc-dec15-flyer.png';
-import dallasWorkshopFlyer from '../assets/images/dallas-nov12-flyer.jpg';
 
 const EVENTS = [
   {
-    date: 'VOTING CLOSES NOV 12',
+    date: 'SAT DEC 12 · 2:30 PM',
     type: 'Competition',
-    title: 'Tables Turned — Public Vote',
-    copy: '18 DJs. One vote for a woman, one vote for a man. Watch the sets and help pick the 10 finalists headed to the live finals in Charlotte.',
-    poshUrl: '/culture-exchange/vote',
-    internal: true,
-    ctaLabel: 'Vote now →',
-    primary: true,
-    image: tablesTurnedFlyer,
-  },
-  {
-    date: 'NOV 12',
-    type: 'Workshop',
-    title: 'Intro to DJ Workshop — Dallas, TX',
-    copy: 'Learn the basics, meet working DJs, get hands-on. Led by DJ Nitecrawler & King Iven. Supported by AMP SPOT. No experience or gear required.',
-    poshUrl: 'https://posh.vip/e/global-lynk-intro-to-dj-workshop-nov-edit-dallas-tx',
-    image: dallasWorkshopFlyer,
+    title: 'Tables Turned: The Final Round — Road to Mexico City',
+    copy: 'Ten DJs. One stage. A champion crowned. Five women and five men compete in three interactive rounds, hosted by Meech!e × DJ K-Mil. Spark House, 500 N Tryon St, Charlotte, NC. Doors 2:30 PM, competition 3–6 PM ET.',
+    poshUrl: 'https://posh.vip/e/tables-turned-the-final-round-road-to-mexico-city',
+    ctaLabel: 'Get tickets on Posh →',
+    image: tablesTurnedFinalFlyer,
   },
   {
     date: 'DEC 15',
@@ -111,7 +100,7 @@ export default function Events() {
                 {ev.internal ? (
                   <a href={ev.poshUrl} style={ev.primary ? buttonPrimary : buttonGhost}>{ev.ctaLabel || 'Learn more'}</a>
                 ) : (
-                  <a href={ev.poshUrl} target="_blank" rel="noreferrer" style={buttonPrimary}>RSVP on Posh →</a>
+                  <a href={ev.poshUrl} target="_blank" rel="noreferrer" style={buttonPrimary}>{ev.ctaLabel || 'RSVP on Posh →'}</a>
                 )}
               </div>
             ))}

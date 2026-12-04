@@ -16,22 +16,21 @@ import {
 const HAPPENING_NOW = [
   {
     key: 'vote',
-    eyebrow: 'Voting opens Tue, Nov 3 · Closes Nov 12',
-    title: 'Tables Turned',
-    copy: '18 DJs compete for the live finals in Charlotte. Watch the sets, then vote for one woman and one man.',
+    eyebrow: 'Sat, Dec 12 · 3–6 PM · Charlotte',
+    title: 'Tables Turned: The Final Round',
+    copy: 'Ten DJs. One stage. A champion crowned. Five women and five men battle for the trip to Mexico City, hosted by Meech!e × DJ K-Mil at Spark House.',
     actions: [
-      { label: 'Watch & vote →', to: '/culture-exchange/vote', primary: true },
+      { label: 'Get tickets ↗', href: 'https://posh.vip/e/tables-turned-the-final-round-road-to-mexico-city', primary: true },
       { label: 'How it works', to: '/culture-exchange' },
     ],
   },
   {
     key: 'workshops',
-    eyebrow: 'Nov 12 · Dec 15',
+    eyebrow: 'Tue, Dec 15 · Washington, DC',
     title: 'Intro to DJ Workshop',
-    copy: 'Beginner-friendly and hands-on. No experience or gear needed. Pick your city:',
+    copy: 'Beginner-friendly and hands-on. No experience or gear needed. Join us in Washington, DC:',
     actions: [
-      { label: 'Dallas · Nov 12', href: 'https://posh.vip/e/global-lynk-intro-to-dj-workshop-nov-edit-dallas-tx', primary: true },
-      { label: 'Washington, DC · Dec 15', href: 'https://posh.vip/e/global-lynk-intro-to-dj-workshop-nov-edit-dc-copy', primary: true },
+      { label: 'Get tickets · Dec 15 ↗', href: 'https://posh.vip/e/global-lynk-intro-to-dj-workshop-nov-edit-dc-copy', primary: true },
       { label: 'See all dates', to: '/events' },
     ],
   },

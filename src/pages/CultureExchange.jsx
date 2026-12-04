@@ -19,7 +19,7 @@ const FINALISTS = {
 
 const DETAILS = [
   { label: 'DATE', value: 'Saturday, December 12, 2026' },
-  { label: 'TIME', value: 'Doors 2:30 PM · Competition 3–6 PM ET' },
+  { label: 'TIME', value: '3–6 PM ET' },
   { label: 'PLACE', value: 'Spark House · 500 N Tryon St, Charlotte, NC' },
   { label: 'HOSTS', value: 'Meech!e × DJ K-Mil' },
 ];
@@ -57,7 +57,7 @@ const MEXICO_EXPERIENCE = [
 const FAQS = [
   {
     q: 'Where and when are the live finals?',
-    a: 'Saturday, December 12, 2026 at Spark House, 500 N Tryon St, Charlotte, NC. Doors open at 2:30 PM and the competition runs 3–6 PM Eastern.',
+    a: 'Saturday, December 12, 2026 at Spark House, 500 N Tryon St, Charlotte, NC. The event runs 3–6 PM Eastern.',
   },
   {
     q: 'How do I get tickets?',

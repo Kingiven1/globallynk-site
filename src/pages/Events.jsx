@@ -6,10 +6,10 @@ import dcDecWorkshopFlyer from '../assets/images/dc-dec15-flyer.png';
 
 const EVENTS = [
   {
-    date: 'SAT DEC 12 · 2:30 PM',
+    date: 'SAT DEC 12 · 3 PM',
     type: 'Competition',
     title: 'Tables Turned: The Final Round — Road to Mexico City',
-    copy: 'Ten DJs. One stage. A champion crowned. Five women and five men compete in three interactive rounds, hosted by Meech!e × DJ K-Mil. Spark House, 500 N Tryon St, Charlotte, NC. Doors 2:30 PM, competition 3–6 PM ET.',
+    copy: 'Ten DJs. One stage. A champion crowned. Five women and five men compete in three interactive rounds, hosted by Meech!e × DJ K-Mil. Spark House, 500 N Tryon St, Charlotte, NC. Doors and competition 3–6 PM ET.',
     poshUrl: 'https://posh.vip/e/tables-turned-the-final-round-road-to-mexico-city',
     ctaLabel: 'Get tickets on Posh →',
     image: tablesTurnedFinalFlyer,

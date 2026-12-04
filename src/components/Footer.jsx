@@ -46,7 +46,7 @@ export default function Footer() {
             <FooterLink to="/events">Events</FooterLink>
             <FooterLink to="/cohort">Cohort</FooterLink>
             <FooterLink to="/alumni">DJs</FooterLink>
-            <FooterLink to="/mix-lab">The Mix Lab</FooterLink>
+            <FooterLink to="/culture-exchange">Tables Turned</FooterLink>
           </div>
           <div>
             <div style={footerLabel}>About</div>

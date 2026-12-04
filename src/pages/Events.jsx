@@ -26,7 +26,7 @@ const EVENTS = [
     date: 'MONTHLY',
     type: 'Workshop',
     title: 'Intro to DJ Workshop — Charlotte, NC',
-    copy: 'Beginner-friendly, hands-on sessions in Charlotte, NC. Next dates: 11/17, 12/15. No experience or gear required.',
+    copy: 'Beginner-friendly, hands-on sessions in Charlotte, NC. See Posh for the next dates. No experience or gear required.',
     poshUrl: 'https://posh.vip/series/intro-to-dj-workshop',
     image: workshopFlyer,
   },

@@ -10,6 +10,18 @@ import logo from '../assets/images/Global-Lynk_Base-Logomark-White@4x.png';
 // link, change it here; nothing below needs to be touched.
 // ──────────────────────────────────────────────────────────────────────────
 
+// Tables Turned finals tickets (Posh).
+const FINALS_URL = 'https://posh.vip/e/tables-turned-the-final-round-road-to-mexico-city';
+
+// A menu link that is either inside this site (`to`) or on another site (`href`, opens in a new tab).
+function NavLink({ item, children, ...rest }) {
+  return item.href ? (
+    <a href={item.href} target="_blank" rel="noreferrer" {...rest}>{children}</a>
+  ) : (
+    <Link to={item.to} {...rest}>{children}</Link>
+  );
+}
+
 const NAV = [
   { to: '/', label: 'Home' },
   {
@@ -23,14 +35,7 @@ const NAV = [
     label: 'Culture Exchange',
     items: [
       { to: '/culture-exchange', label: 'Tables Turned' },
-      { to: '/culture-exchange/vote', label: 'Watch & vote' },
-    ],
-  },
-  {
-    label: 'Art Basel',
-    items: [
-      { to: '/mix-lab', label: 'The Mix Lab' },
-      { to: '/mix-lab/partner-application', label: 'Become a Community Partner' },
+      { href: FINALS_URL, label: 'Finals tickets ↗' },
     ],
   },
   {
@@ -46,8 +51,8 @@ const NAV = [
 ];
 
 // The one highlighted button in the bar. Point it at whatever matters most right now
-// (voting today; later the Mix Lab or a workshop).
-const FEATURED = { to: '/culture-exchange/vote', label: 'Vote now' };
+// (the Dec 12 finals now; later a workshop or the next event).
+const FEATURED = { href: FINALS_URL, label: 'Get tickets' };
 
 const ADMIN_ITEMS = [
   { to: '/admin/students', label: 'Students' },
@@ -187,9 +192,9 @@ export default function Nav() {
               }}
             >
               {group.items.map((item) => (
-                <Link
-                  key={item.to}
-                  to={item.to}
+                <NavLink
+                  item={item}
+                  key={item.to || item.href}
                   role="menuitem"
                   className="lynk-dd-item"
                   style={{
@@ -203,7 +208,7 @@ export default function Nav() {
                   }}
                 >
                   {item.label}
-                </Link>
+                </NavLink>
               ))}
             </div>
           </div>
@@ -250,9 +255,9 @@ export default function Nav() {
           )}
 
           {FEATURED && (
-            <Link to={FEATURED.to} style={featuredStyle}>
+            <NavLink item={FEATURED} style={featuredStyle}>
               {FEATURED.label}
-            </Link>
+            </NavLink>
           )}
 
           {session ? (
@@ -319,9 +324,9 @@ export default function Nav() {
           }}
         >
           {FEATURED && (
-            <Link to={FEATURED.to} onClick={() => setOpen(false)} style={{ ...featuredStyle, textAlign: 'center' }}>
+            <NavLink item={FEATURED} onClick={() => setOpen(false)} style={{ ...featuredStyle, textAlign: 'center' }}>
               {FEATURED.label}
-            </Link>
+            </NavLink>
           )}
 
           {NAV.map((entry) =>
@@ -329,9 +334,9 @@ export default function Nav() {
               <div key={entry.label} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
                 <div style={mobileHeading}>{entry.label}</div>
                 {entry.items.map((item) => (
-                  <Link key={item.to} to={item.to} onClick={() => setOpen(false)} style={{ ...mobileLink(item.to), paddingLeft: '10px' }}>
+                  <NavLink key={item.to || item.href} item={item} onClick={() => setOpen(false)} style={{ ...mobileLink(item.to), paddingLeft: '10px' }}>
                     {item.label}
-                  </Link>
+                  </NavLink>
                 ))}
               </div>
             ) : (

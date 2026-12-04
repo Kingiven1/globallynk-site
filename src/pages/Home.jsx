@@ -35,14 +35,13 @@ const HAPPENING_NOW = [
     ],
   },
   {
-    key: 'mixlab',
-    eyebrow: 'Miami Art Week · Thu, Dec 3 · Wynwood',
-    title: 'The Mix Lab',
-    copy: 'Free hands-on DJ workshops, talks and live sets at The LAB Miami. Request your invitation, or bring your business in as a Community Partner.',
+    key: 'cohort',
+    eyebrow: '8 weeks · Charlotte',
+    title: 'The GlobalLYNK DJ Cohort',
+    copy: 'Go deeper than a one-night workshop. Real instructors, a real skill by graduation, and a lifetime alumni community.',
     actions: [
-      { label: 'Request an invitation ↗', href: 'https://luma.com/2sd53ba8', primary: true },
-      { label: 'Explore The Mix Lab →', to: '/mix-lab' },
-      { label: 'Become a partner', to: '/mix-lab/partner-application' },
+      { label: 'Explore the cohort →', to: '/cohort', primary: true },
+      { label: 'Meet the DJs', to: '/alumni' },
     ],
   },
 ];

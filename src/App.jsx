@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Nav from './components/Nav';
 import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -16,9 +16,6 @@ import BookDJ from './pages/BookDJ';
 import Login from './pages/Login';
 import ResetPassword from './pages/ResetPassword';
 import CultureExchange from './pages/CultureExchange';
-import CultureExchangeVote from './pages/CultureExchangeVote';
-import MixLab from './pages/MixLab';
-import MixLabPartnerApply from './pages/MixLabPartnerApply';
 import Privacy from './pages/Privacy';
 import Portal from './pages/Portal';
 import AdminStudents from './pages/AdminStudents';
@@ -26,6 +23,9 @@ import AdminVotes from './pages/AdminVotes';
 import JudgeScoring from './pages/JudgeScoring';
 import AdminPartners from './pages/AdminPartners';
 import { page } from './styles/tokens';
+
+// Retired pages (public voting closed Nov 12; The Mix Lab was Dec 3). The page files are still in
+// src/pages, just not routed. Old links and bookmarks are sent to the pages below instead of a blank screen.
 
 export default function App() {
   return (
@@ -46,9 +46,9 @@ export default function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="/culture-exchange" element={<CultureExchange />} />
-            <Route path="/culture-exchange/vote" element={<CultureExchangeVote />} />
-            <Route path="/mix-lab" element={<MixLab />} />
-            <Route path="/mix-lab/partner-application" element={<MixLabPartnerApply />} />
+            <Route path="/culture-exchange/vote" element={<Navigate to="/culture-exchange" replace />} />
+            <Route path="/mix-lab" element={<Navigate to="/" replace />} />
+            <Route path="/mix-lab/partner-application" element={<Navigate to="/" replace />} />
             <Route path="/privacy" element={<Privacy />} />
             <Route
               path="/portal"
